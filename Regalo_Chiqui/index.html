@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09140e" />
+  <title>Feliz cumpleaños, Wilmer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+  <div id="particles" aria-hidden="true"></div>
+  <div id="confetti" aria-hidden="true"></div>
+  <audio id="music" loop preload="none"><source src="assets/musica.mp3" type="audio/mpeg" /></audio>
+  <button class="music-button" id="musicButton" type="button" aria-label="Activar música">🔊 <span>Música</span></button>
+
+  <main class="experience">
+    <section class="scene active intro">
+      <div class="pixel-cloud cloud-one"></div><div class="pixel-cloud cloud-two"></div>
+      <div class="intro-card panel">
+        <span class="eyebrow">✦ EDICIÓN ESPECIAL ✦</span>
+        <p class="intro-line">✨ Tengo algo preparado para ti... ✨</p>
+        <h1>Wilmer <span>💚</span></h1>
+        <p class="subcopy">Una aventura creada especialmente para ti</p>
+        <button class="button primary" data-next>ENTRAR <span>🎮</span></button>
+      </div>
+      <div class="ground" aria-hidden="true"></div>
+    </section>
+
+    <section class="scene birthday">
+      <div class="balloon b1">🎈</div><div class="balloon b2">🎈</div><div class="balloon b3">🎈</div>
+      <div class="birthday-content">
+        <span class="badge">★ NIVEL NUEVO DESBLOQUEADO ★</span>
+        <h2>¡NIVEL<br><em>DESBLOQUEADO!</em> 🎉</h2>
+        <p>Wilmer, completaste la misión. ¡Sigue disfrutando tu aventura! 💚</p>
+        <div class="birthday-image-frame"><video src="assets/imagenes/cumple-brawl.mp4" autoplay muted loop playsinline aria-label="Video especial de cumpleaños"></video></div>
+        <button class="button primary" data-next>CONTINUAR <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="scene mission">
+      <div class="mission-content">
+        <span class="badge">🎮 NUEVA MISIÓN DESBLOQUEADA 🎮</span>
+        <h2>Misión: <em>Disfrutar tu cumpleaños al máximo.</em></h2>
+        <div class="mission-card panel">
+          <h3>MISIÓN DE WILMER</h3>
+          <ul class="mission-list">
+            <li><label><input type="checkbox" /> <span>❤️ Sonreír</span></label></li>
+            <li><label><input type="checkbox" /> <span>🎂 Comer pastel</span></label></li>
+            <li><label><input type="checkbox" /> <span>🎮 Divertirse</span></label></li>
+            <li><label><input type="checkbox" /> <span>✨ Cumplir sueños</span></label></li>
+            <li><label><input type="checkbox" /> <span>💚 Ser feliz</span></label></li>
+          </ul>
+          <div class="progress-track"><span id="progressBar"></span></div><p id="progressText">0% completado</p>
+        </div>
+        <p id="missionComplete" class="complete" aria-live="polite"></p>
+        <button class="button primary hidden" id="missionNext" type="button" data-next>CONTINÚA <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="scene letter">
+      <div class="letter-content">
+        <h2>Un pequeño mensaje para ti 💌</h2>
+        <article class="letter-card">
+          <div class="stamp">W<br>★</div>
+          <p><strong>Querido Wilmer:</strong></p>
+          <p>Hoy es un día especial, y aunque probablemente podría limitarme a decirte <em>“feliz cumpleaños”</em>, siento que este año quería decirte un poquito más.</p>
+          <p>Me alegra muchísimo poder compartir contigo este día. Es la primera vez que tengo la oportunidad de acompañarte en tu cumpleaños y, aunque pueda parecer un detalle pequeño, para mí significa bastante. Me hace ilusión estar presente y poder formar parte, aunque sea de una pequeña manera, de un día importante para ti.</p>
+          <p>Quiero desearte un nuevo año lleno de cosas bonitas. Que puedas cumplir tus metas, descubrir nuevos caminos, disfrutar muchísimo y, sobre todo, estar bien. Me importa saber que estás bien, que te estás cuidando y que en el futuro puedas mirar atrás y sentirte orgulloso de todo lo que hayas conseguido.</p>
+          <p>A veces quizá no lo digo, pero me preocupo por ti más de lo que debería. Me importa lo que haces, lo que te pasa y lo que pueda llegar a pasarte. Y creo que eso dice bastante de lo mucho que has llegado a importarme.</p>
+          <p>También me gusta mucho la convivencia que tenemos. Me gusta poder compartir momentos contigo, reírnos, hablar de cualquier cosa y seguir conociéndote poquito a poquito. Cada vez descubro algo nuevo de ti, y sinceramente me gusta eso… me gusta conocerte más.</p>
+          <p>No sé exactamente en qué lugar poner todo lo que siento. Hay momentos en los que pienso que lo mejor es simplemente disfrutar de lo que tenemos y ser esa amiga que está para ti; y hay otros en los que mis sentimientos se ponen un poquito más complicados y me hacen preguntarme si quizás podría querer algo más.</p>
+          <p>Pero hoy no quiero hablar de etiquetas ni de respuestas. Hoy quiero simplemente celebrar que existes y que tuve la suerte de conocerte.</p>
+          <p>Porque entre todas las personas que podrían haber aparecido en mi vida, tú terminaste convirtiéndote en alguien importante para mí de una manera que probablemente no esperaba.</p>
+          <p>Y aunque alguna vez me ponga celosa, aunque a veces no sepa muy bien qué hacer con lo que siento y aunque nuestra situación pueda ser un poquito confusa, hay algo que sí tengo claro: <strong>te quiero, te aprecio y te estimo muchísimo.</strong></p>
+          <p>Así que, cariño…</p>
+          <p><strong>Feliz cumpleaños. 🎂💚</strong></p>
+          <p>Espero que este nuevo año de tu vida te traiga muchas razones para sonreír, nuevas aventuras, sueños cumplidos y personas que te quieran bonito.</p>
+          <p>Me alegra poder estar aquí, compartir este cumpleaños contigo y seguir descubriendo quién eres.</p>
+          <p>Y quién sabe… quizá todavía nos queden muchas cosas por descubrir.</p>
+          <p><strong>Disfruta muchísimo tu día. Te lo mereces.</strong><br>💚✨</p>
+        </article>
+        <button class="button primary" data-next>MENSAJE FINAL <span>💫</span></button>
+      </div>
+    </section>
+
+    <section class="scene cake-scene">
+      <div class="cake-content">
+        <span class="badge">★ BONUS ESPECIAL ★</span>
+        <h2>¡Pide un deseo! ✨</h2>
+        <p>Presiona el pastel para encender la sorpresa.</p>
+        <button class="cake-button" id="cakeButton" type="button" aria-label="Presionar el pastel"><span class="candle">🕯️</span><span class="cake-emoji">🎂</span></button>
+        <p id="cakeMessage" class="cake-message" aria-live="polite"></p>
+        <button class="button primary hidden" id="cakeNext" type="button" data-next>VER LA CARTA <span>💌</span></button>
+      </div>
+    </section>
+
+    <section class="scene finale">
+      <div class="final-content">
+        <div class="heart" aria-hidden="true">♥</div>
+        <h2>Cariño</h2>
+        <p class="final-lead">Espero que este cumpleaños sea solo el comienzo de un año increíble para ti.</p>
+        <p class="final-title">Feliz cumpleaños, campeón. 🎂🎮💚</p>
+        <p class="final-note">Que nunca dejes de soñar y luchar por lo que quieres. ✨</p>
+        <button class="button ghost" id="restart" type="button">VOLVER A JUGAR <span>↻</span></button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
